@@ -1,0 +1,8 @@
+id,party,invoice,amount,why_suspicious
+159,Trinity Supply Co,INV-10179,62950.15,Same supplier and amount within days of an earlier invoice
+599,Trinity Supply Co,INV-10180,47211.39,Same supplier and amount within days of an earlier invoice
+1024,Trinity Supply Co,INV-10183,86691.22,Same supplier and amount within days of an earlier invoice
+347,Llano Controls,2058,5361.42,Invoice number already used by another supplier
+831,Llano Controls,2111,40171.84,Invoice number already used by another supplier
+1286,Rio Grande Ductwork,,42474.21,Accrual with no reversal in this year's ledger
+104,Northpark Properties,INV1004,62000.0,Same supplier and amount as every other month
